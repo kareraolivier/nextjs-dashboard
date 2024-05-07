@@ -1,0 +1,18 @@
+{
+  "default_branch": "main",
+  "branches": [
+    "ft/bug",
+    "main",
+    "origin"
+  ],
+  "parent": {
+    "ft/bug": "main",
+    "main": null,
+    "origin": "main"
+  },
+  "order": [
+    "main",
+    "ft/bug",
+    "origin"
+  ]
+}
